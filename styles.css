@@ -35,7 +35,7 @@ body {
     padding-top: 200px; 
     background-color: transparent;
 
-    background-image: url('Fondo1.jpg');
+    background-image: url('img/Fondo1.jpg');
     background-size: cover; /* Asegura que la imagen cubra todo el contenedor */
     background-position: center;
     background-repeat: no-repeat;
@@ -112,4 +112,7 @@ body {
     .details, .message {
         font-size: 1em;
     }
+}
+.details a {
+    color: #ffa500;
 }
